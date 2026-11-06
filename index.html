@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="精選繁體中文 AI 圖像生成提示詞靈感庫" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      try {
+        var theme = localStorage.getItem('ipv.theme.v1');
+        document.documentElement.dataset.theme = ['editorial','pastel-lavender','pastel-blush','pastel-mint'].includes(theme) ? theme : 'editorial';
+      } catch (_) { document.documentElement.dataset.theme = 'editorial'; }
+    </script>
+    <meta name="color-scheme" content="light" />
+    <title>靈感匣 · 圖庫與模組庫</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
